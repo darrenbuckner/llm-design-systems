@@ -3974,3 +3974,30 @@ Operator-grade and plainspoken: pure black, warm charcoal, and condensed headlin
 
 ---
 
+## Limestone Rail (ID: `light-technical-rail-057-001`)
+
+**Description:** A pale stone-grey system for enterprise infrastructure and platform marketing, where every section sits inside a hairline-ruled cell framed by dashed vertical rails. Tight grotesk headlines, spaced mo
+
+**Tags:** `light`, `minimal`, `professional`, `enterprise`, `saas`, `monospace`, `monochrome`, `forms`, `developer`
+
+**Colors:** `#F4F4F3`, `#FAFAF9`, `#1C1B1A`, `#8C6F63`, `#E2E1DE`
+
+**Design Tone:**
+Quietly technical and procedural: an infrastructure product presented like a ruled engineering sheet, where credibility comes from alignment and restraint rather than color. It reads as calm, controlled and enterprise-ready, with the dashed rails and mono labels hinting at blueprints and config files.
+
+**Usage Notes:**
+1. Keep the page ground `#F4F4F3`. Swapping it to pure white removes the Page → Panel → White elevation ladder and the system goes flat and generic.
+2. Never add drop shadows or rounded cards. Lift a surface by stepping its background one tone lighter and giving it a Hairline border.
+3. Draw the dashed rails on the frame, not on sections. If each section draws its own rails, dashes misalign at every boundary and the blueprint effect breaks.
+4. Every section heading gets a mono eyebrow. Headings without one read as a different system.
+5. Cap font weight at 500. Setting headlines at 600–700 turns the tight grotesk into a startup template.
+6. Use the taupe accent in at most two small places per screen: quote glyphs and the active progress segment. As a button or link color it cheapens the palette immediately.
+7. Only one filled button style exists. Secondary actions are text links with an arrow or icon squares; do not invent a grey or outlined button.
+8. Cells share borders. Adjacent grid cells must collapse to a single 1px line; doubled 2px seams are the most common implementation error.
+9. Use `clamp()` for display and quote sizes so 76px headlines survive a 393px viewport without a media query, and give grid children `min-width: 0`.
+10. Keep monospace to labels, eyebrows and utility cells. Mono body copy turns the page into a terminal theme, which this is not.
+
+[View Full System Definition](systems/light-technical-rail-057-001/system.md)
+
+---
+
