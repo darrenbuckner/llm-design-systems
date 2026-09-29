@@ -4001,3 +4001,30 @@ Quietly technical and procedural: an infrastructure product presented like a rul
 
 ---
 
+## Flint Prospectus (ID: `dark-mono-prospectus-058-001`)
+
+**Description:** A near-black, single-column one-pager for small funds, studios, and operators who want to state a thesis, a track record, and terms in plain words. Monospace wordmark and letterspaced labels frame gro
+
+**Tags:** `dark`, `minimal`, `monospace`, `financial`, `editorial`, `high-contrast`, `mobile-first`
+
+**Colors:** `#151817`, `#EEF0EF`, `#C1C6C4`, `#8F9492`, `#80BFA0`
+
+**Design Tone:**
+Quiet, plain-spoken confidence: a dark text page that sounds like two operators talking, not a firm selling. The monospace framing adds a builder's precision, while grotesk prose and a single sage dot keep it warm and human rather than terminal-cold.
+
+**Usage Notes:**
+1. Keep the ground at `#151817`. Pure black reads as a terminal theme and loses the faint green warmth that the sage accent depends on.
+2. Mono is for names and labels only. Setting body prose or bullets in Space Mono turns this into a developer-tool page and destroys the reading comfort.
+3. Never introduce cards, panels, or background bands to separate sections. A hairline and 28–36px of space is the whole separation system; boxes make it look like a SaaS template.
+4. The sage accent appears as small marks: bullet dots, focus rings, a link underline on hover. Do not fill buttons with it or tint headings green.
+5. Only the hero headline is large. Promoting section content to big type (e.g. oversized stats with hero-sized numerals) breaks the calm, memo-like cadence.
+6. Use three text colours in strict order: ink for things to notice, `#C1C6C4` for things to read, `#8F9492` for things to reference. A fourth grey muddies hierarchy.
+7. Stay single-column at every width. A two-column desktop layout for "who we are" or stats is the most common misreading and makes it look like a pitch deck.
+8. The theme toggle is a real part of the system. If you add light mode, swap tokens only; spacing, type, and hairline structure must stay identical.
+9. No shadows, gradients, glows, or icons beyond the sun/moon toggle and small social glyphs. Decorative iconography next to list items or stats reads as marketing filler.
+10. Write copy in first-person plural, short declarative sentences, with concrete numbers. The design only works when the words are plain; hype copy on this chrome feels like a costume.
+
+[View Full System Definition](systems/dark-mono-prospectus-058-001/system.md)
+
+---
+
