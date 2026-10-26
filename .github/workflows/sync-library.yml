@@ -66,5 +66,19 @@ jobs:
             echo "No changes."
           else
             git commit -m "chore: sync design system library"
-            git push
+            # Retry against a moved branch; a single push loses the sync to any
+            # commit that lands after checkout.
+            for attempt in 1 2 3; do
+              if git push; then
+                exit 0
+              fi
+              echo "push rejected on attempt ${attempt}; rebasing onto the updated branch"
+              git pull --rebase origin "${GITHUB_REF_NAME}" || {
+                git rebase --abort
+                echo "::error::rebase conflict; the sync was not pushed"
+                exit 1
+              }
+            done
+            echo "::error::the sync could not be pushed after 3 attempts"
+            exit 1
           fi
